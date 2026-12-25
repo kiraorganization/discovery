@@ -20,7 +20,7 @@
   --bg:#06080f; --bg-soft:#0a0e1a; --panel:#0e1322; --panel-2:#131b30;
   --line:rgba(255,255,255,.08); --line-strong:rgba(255,255,255,.16);
   --text:#e9edfa; --muted:#98a3c2; --dim:#6f7a99;
-  --accent:#7c5cff; --accent-2:#4f8cff; --accent-3:#37d6a8; --gold:#f0b866;
+  --accent:#7c5cff; --accent-2:#b06bff; --accent-3:#37d6a8; --gold:#f0b866;
   --radius:18px; --shadow:0 24px 60px -28px rgba(0,0,0,.9);
   --bar:rgba(6,8,15,.78);
 }
@@ -36,7 +36,7 @@ html,body{margin:0;padding:0}
 body{
   background:
     radial-gradient(1100px 620px at 88% -8%, rgba(124,92,255,.20), transparent 60%),
-    radial-gradient(900px 520px at 6% 4%, rgba(79,140,255,.16), transparent 62%),
+    radial-gradient(900px 520px at 6% 4%, rgba(176,107,255,.16), transparent 62%),
     var(--bg);
   color:var(--text);
   font-family:"Cairo", system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
@@ -127,7 +127,7 @@ section.block{margin:42px 0}
 .badge .dot{width:7px;height:7px;border-radius:50%;background:currentColor}
 .badge[data-cat="person"]{color:var(--gold)}
 .badge[data-cat="invention"]{color:#b79cff}
-.badge[data-cat="science"]{color:#8bb8ff}
+.badge[data-cat="science"]{color:#f472b6}
 .badge[data-cat="history"]{color:#5ee0bb}
 .year{font-size:12px;color:var(--dim);font-variant-numeric:tabular-nums}
 
@@ -204,7 +204,7 @@ section.block{margin:42px 0}
 .cat-card .ico svg{width:24px;height:24px;display:block}
 .cat-card[data-cat="person"] .ico{color:var(--gold)}
 .cat-card[data-cat="invention"] .ico{color:#b79cff}
-.cat-card[data-cat="science"] .ico{color:#8bb8ff}
+.cat-card[data-cat="science"] .ico{color:#f472b6}
 .cat-card[data-cat="history"] .ico{color:#5ee0bb}
 .chip svg{width:14px;height:14px;vertical-align:-2px;margin-inline-end:5px}
 .btn svg{width:16px;height:16px}
@@ -212,14 +212,14 @@ section.block{margin:42px 0}
 .h-ico svg{width:19px;height:19px}
 .h-ico[data-cat="person"]{color:var(--gold)}
 .h-ico[data-cat="invention"]{color:#b79cff}
-.h-ico[data-cat="science"]{color:#8bb8ff}
+.h-ico[data-cat="science"]{color:#f472b6}
 .h-ico[data-cat="history"]{color:#5ee0bb}
 /* card top accent */
 .card{overflow:hidden}
 .card::before{content:"";position:absolute;inset-inline:0;top:0;height:3px;background:linear-gradient(90deg,var(--cc,var(--accent)),transparent)}
 .card[data-cat="person"]{--cc:var(--gold)}
-.card[data-cat="invention"]{--cc:#a78bfa}
-.card[data-cat="science"]{--cc:#6ea8ff}
+.card[data-cat="invention"]{--cc:#9d7bff}
+.card[data-cat="science"]{--cc:#f472b6}
 .card[data-cat="history"]{--cc:#4ecfa8}
 /* denser timeline */
 .tl .ev{padding:12px 14px}

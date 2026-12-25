@@ -2,8 +2,8 @@
    بيانات الموضوعات والأحداث. كل موضوع مرتبط بموضوعات أخرى عبر related. */
 const CATEGORIES = [
   { id: "person",    name: "شخصيات علمية", icon: "👤", color: "#f0b866" },
-  { id: "invention", name: "اختراعات",     icon: "⚙️", color: "#a78bfa" },
-  { id: "science",   name: "علوم ونظريات", icon: "🔬", color: "#6ea8ff" },
+  { id: "invention", name: "اختراعات",     icon: "⚙️", color: "#9d7bff" },
+  { id: "science",   name: "علوم ونظريات", icon: "🔬", color: "#f472b6" },
   { id: "history",   name: "حضارات وتاريخ", icon: "🏛️", color: "#4ecfa8" }
 ];
 
